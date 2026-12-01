@@ -6,6 +6,14 @@
         <p class="page-desc">{{ meta.desc }}</p>
       </div>
       <div class="page-actions">
+        <RouterLink
+          v-if="meta.key === 'material_in' || meta.key === 'material_out'"
+          class="btn flow-link"
+          data-testid="open-material-flow"
+          to="/material-flow"
+        >
+          送货补录/交接对账
+        </RouterLink>
         <button class="btn primary" data-testid="open-create" type="button" @click="openCreate">
           登记{{ meta.entity }}
         </button>
